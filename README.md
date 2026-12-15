@@ -10,7 +10,8 @@ A Governance, Risk, and Compliance (GRC) assessment evaluating **32 core cyberse
 * **Executive Reporting:** Microsoft Power BI Desktop
 
 ## 📊 GRC Compliance Dashboard
-![SAMA and NCA GRC Dashboard](grc%dashboard%comp.png)
+![SAMA and NCA GRC Dashboard](grc%20dashboard%20comp.png)
+
 
 ## 🔍 Key Audit & Compliance Insights
 1. **Maturity Gap vs. SAMA Benchmark:** Across 32 audited controls, average current maturity stands at **2.50** against a target benchmark of **3.44** (below SAMA's mandatory Maturity Level 3 baseline).
