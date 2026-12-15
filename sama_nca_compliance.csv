@@ -1,0 +1,33 @@
+Control_ID,Framework,Domain,Control_Title,Owner_Department,Implementation_Status,Current_Maturity,Target_Maturity,Risk_Rating,Remediation_Due_Date
+NCA-1-1,NCA ECC-2:2024,1. Cybersecurity Governance,Cybersecurity Strategy & Roadmap,CISO Office,Implemented,4,4,Low,2026-06-30
+NCA-1-2,NCA ECC-2:2024,1. Cybersecurity Governance,Cybersecurity Management & Steering Committee,CISO Office,Implemented,4,4,Low,2026-06-30
+NCA-1-3,NCA ECC-2:2024,1. Cybersecurity Governance,Cybersecurity Policies & Standards Review,GRC Team,Implemented,3,4,Low,2026-08-15
+NCA-1-4,NCA ECC-2:2024,1. Cybersecurity Governance,Cybersecurity Roles & Responsibilities,HR & Legal,Partially Implemented,2,3,Medium,2026-10-01
+NCA-1-5,NCA ECC-2:2024,1. Cybersecurity Governance,Cybersecurity Risk Management Methodology,GRC Team,Implemented,3,4,Low,2026-07-20
+NCA-1-6,NCA ECC-2:2024,1. Cybersecurity Governance,Information Technology Project Security,PMO & IT,Partially Implemented,2,3,Medium,2026-11-15
+NCA-1-7,NCA ECC-2:2024,1. Cybersecurity Governance,Compliance with Cybersecurity Laws & Regulations,Legal & GRC,Implemented,4,4,Low,2026-05-10
+NCA-1-8,NCA ECC-2:2024,1. Cybersecurity Governance,Periodic Cybersecurity Review & Audit,Internal Audit,Partially Implemented,2,3,High,2026-09-30
+NCA-2-1,NCA ECC-2:2024,2. Cybersecurity Defense,Asset Management & Inventory Classification,IT Operations,Implemented,3,4,Low,2026-07-01
+NCA-2-2,NCA ECC-2:2024,2. Cybersecurity Defense,Identity & Access Management (MFA & RBAC),IAM Team,Implemented,4,4,Low,2026-06-15
+NCA-2-3,NCA ECC-2:2024,2. Cybersecurity Defense,Information System & Processing Facilities Protection,IT Infrastructure,Partially Implemented,2,3,High,2026-09-15
+NCA-2-4,NCA ECC-2:2024,2. Cybersecurity Defense,Email Protection & Anti-Phishing Controls,SOC & Email Ops,Implemented,3,4,Low,2026-08-01
+NCA-2-5,NCA ECC-2:2024,2. Cybersecurity Defense,Network Security & Segmentation,Network Security,Partially Implemented,2,3,High,2026-10-15
+NCA-2-6,NCA ECC-2:2024,2. Cybersecurity Defense,Mobile Devices Security & MDM,IT Operations,Not Implemented,1,3,High,2026-11-30
+NCA-2-7,NCA ECC-2:2024,2. Cybersecurity Defense,Data & Information Protection (DLP & Encryption),Data Security,Partially Implemented,2,3,Critical,2026-09-01
+NCA-2-8,NCA ECC-2:2024,2. Cybersecurity Defense,Vulnerability Management & Patching,SecOps,Implemented,3,4,Medium,2026-08-20
+NCA-2-9,NCA ECC-2:2024,2. Cybersecurity Defense,Penetration Testing & Red Teaming,Offensive Security,Not Implemented,1,3,Critical,2026-10-30
+NCA-2-10,NCA ECC-2:2024,2. Cybersecurity Defense,Cybersecurity Event Logs & Monitoring (SIEM),SOC Team,Implemented,3,4,Low,2026-07-15
+NCA-3-1,NCA ECC-2:2024,3. Cybersecurity Resilience,Business Continuity & Disaster Recovery (BCDR),BCM Team,Partially Implemented,2,3,Critical,2026-09-25
+NCA-4-1,NCA ECC-2:2024,4. Third-Party & Cloud Computing,Third-Party Cybersecurity Risk Assessment,Procurement & GRC,Not Implemented,1,3,High,2026-11-10
+SAMA-1.1,SAMA CSF,1. Leadership & Governance,Cybersecurity Governance & Board Oversight,CISO Office,Implemented,4,4,Low,2026-06-30
+SAMA-1.2,SAMA CSF,1. Leadership & Governance,Cybersecurity Strategy & Budget Allocation,Finance & CISO,Implemented,3,3,Low,2026-07-15
+SAMA-1.3,SAMA CSF,1. Leadership & Governance,Cybersecurity Awareness & Training Program,HR & GRC,Implemented,3,4,Low,2026-08-01
+SAMA-2.1,SAMA CSF,2. Risk Management & Compliance,Cybersecurity Risk Assessment & Treatment,GRC Team,Implemented,3,3,Low,2026-07-30
+SAMA-2.2,SAMA CSF,2. Risk Management & Compliance,Regulatory Compliance Monitoring (SAMA Reporting),GRC Team,Partially Implemented,2,3,High,2026-09-10
+SAMA-2.3,SAMA CSF,2. Risk Management & Compliance,Independent Cybersecurity Audit,Internal Audit,Not Implemented,1,3,Critical,2026-10-20
+SAMA-3.1,SAMA CSF,3. Operations & Technology,Security Operations Center (SOC) & Threat Intel,SOC Team,Implemented,3,4,Low,2026-08-10
+SAMA-3.2,SAMA CSF,3. Operations & Technology,Incident Response & Crisis Management Plan,SOC & CISO,Partially Implemented,2,3,Critical,2026-09-05
+SAMA-3.3,SAMA CSF,3. Operations & Technology,Cryptography & Key Management,IT Security,Partially Implemented,2,3,High,2026-10-12
+SAMA-3.4,SAMA CSF,3. Operations & Technology,Payment Systems & SWIFT Security Controls,Payment Ops,Implemented,3,4,Medium,2026-08-25
+SAMA-4.1,SAMA CSF,4. Third-Party Security,Vendor & Outsourced Service Provider Security,Procurement & GRC,Not Implemented,1,3,High,2026-11-05
+SAMA-4.2,SAMA CSF,4. Third-Party Security,Cloud Computing & Hosting Compliance (KSA Residency),Cloud Ops,Partially Implemented,2,3,Critical,2026-09-20
